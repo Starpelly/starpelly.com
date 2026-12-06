@@ -134,5 +134,13 @@
         "date": "2026-09-29",
         "link": "https://www.youtube.com/watch?v=EPAGXfHkBLA",
         "thumb": "/things/EPAGXfHkBLA.jpg"
+    },
+    {
+        "id": "one-man-hide-and-seek",
+        "type": "video",
+        "title": "One-Man Hide & Seek",
+        "date": "2026-12-06",
+        "link": "https://www.youtube.com/watch?v=JAlsN5kCOgg",
+        "thumb": "/things/JAlsN5kCOgg.jpg"
     }
 ]
